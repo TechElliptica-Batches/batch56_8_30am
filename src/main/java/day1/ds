@@ -1,0 +1,10 @@
+while(input != 0){
+int reminder = input % 10;
+reverseNumber = reverseNumber * 10 + reminder;
+input = input / 10;
+}
+if(reverseNumber == temp){
+ System.out.println(temp + " is palindrom");
+}else{
+ System.out.println(temp + " is not palindrom");
+}
